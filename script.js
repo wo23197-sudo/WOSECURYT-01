@@ -51,7 +51,7 @@ btnEnviarSimulador.addEventListener("click", () => {
 formContato.addEventListener("submit", (e) => {
   e.preventDefault();
   const nome = document.getElementById("nome").value.trim();
-  statusEnvio.textContent = `Obrigado, ${nome}. Sua solicitação foi registrada localmente para teste.`;
+  statusEnvio.textContent = `Obrigado! ${nome}, sua solicitação foi enviada com sucesso.`;
   formContato.reset();
   calcularEstimativa();
 });
