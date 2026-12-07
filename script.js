@@ -7,6 +7,9 @@ const btnEnviarSimulador = document.getElementById("btn-enviar-simulador");
 const mensagemTextarea = document.getElementById("mensagem");
 const formContato = document.getElementById("form-contato");
 const statusEnvio = document.getElementById("status-envio");
+const TELEFONE_DESTINO = "5511993492423"; // Substitua pelo número que vai receber o orçamento (DDI + DDD + número)
+const botaoWhatsapp = document.querySelector(".wp");
+
 
 const PRECO_CAMERA = 370;
 const PRECO_ALARMA = 1350;
@@ -57,3 +60,35 @@ formContato.addEventListener("submit", (e) => {
 });
 
 calcularEstimativa();
+
+
+
+function montarMensagemOrcamento() {
+  const empresa = document.getElementById("nome").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const telefone = document.getElementById("telefone").value.trim();
+  const servico = document.getElementById("mensagem").value.trim();
+
+  return [
+    "Olá! Gostaria de solicitar um orçamento:",
+    empresa ? `*Empresa:* ${empresa}` : null,
+    email ? `*E-mail:* ${email}` : null,
+    telefone ? `*Telefone:* ${telefone}` : null,
+    servico ? `*Serviço:* ${servico}` : null,
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+function abrirWhatsappComFormulario() {
+  const mensagem = montarMensagemOrcamento();
+  const url = `https://wa.me/${TELEFONE_DESTINO}?text=${encodeURIComponent(mensagem)}`;
+
+  window.open(url, "_blank", "noopener,noreferrer");
+
+  if (statusEnvio) {
+    statusEnvio.textContent = "Redirecionando para o WhatsApp...";
+  }
+}
+
+botaoWhatsapp.addEventListener("click", abrirWhatsappComFormulario);
