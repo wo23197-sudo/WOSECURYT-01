@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wo Securyt | Instalação de Segurança Eletrônica</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">Wo Securyt</a>
+      <nav class="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contato" class="btn-nav">Fale Conosco : 9(11) 993492423</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Segurança Eletrônica Residencial e Empresarial</span>
+        <h1>Instalação de câmeras, alarmes, intertravamento e controle de acesso com precisão técnica.</h1>
+        <p>Projetos sob medida com monitoramento remoto, cabeamento estruturado e suporte técnico especializado.</p>
+        <div class="hero-actions">
+          <a href="#orcamento" class="btn-primary">Simular Orçamento</a>
+          <a href="#servicos" class="btn-secondary">Ver Soluções</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Cobertura Completa</h3>
+        <ul>
+          <li>CFTV IP em alta definição com visão noturna</li>
+          <li>Centrais de alarme com sensores sem fio e setorização</li>
+          <li>Controle de acesso biométrico, tag e interfonia IP</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="section">
+    <div class="container">
+      <h2>Soluções de Instalação</h2>
+      <p class="subtitle">Equipamentos homologados e instalação limpa com garantia de funcionamento.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>CFTV e Câmeras IP</h3>
+          <p>Instalação de câmeras dome, bullet e Speed Dome com gravação em NVR e acesso via celular.</p>
+        </article>
+        <article class="card">
+          <h3>Alarmes e Sensores</h3>
+          <p>Proteção perimetral e interna com sensores infravermelho, abertura de portas e sirenes.</p>
+        </article>
+        <article class="card">
+          <h3>Perímetro e Acesso</h3>
+          <p>Cerca elétrica industrial/residencial, fechaduras eletrônicas, tags RFID e reconhecimento facial.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="orcamento" class="section alt-bg">
+    <div class="container calc-box">
+      <div>
+        <h2>Simulador Rápido de Instalação</h2>
+        <p class="subtitle">Selecione os itens para ter uma estimativa inicial de equipamentos e mão de obra.</p>
+
+        <div class="field">
+          <label for="cameras">Quantidade de Câmeras IP (R$ 370/un instalada)</label>
+          <input type="number" id="cameras" min="0" max="64" value="4" />
+        </div>
+
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" id="alarme" checked />
+            Central de Alarme + 4 Sensores (R$ 1.350) Intelbras.
+          </label>
+        </div>
+
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" id="intertravamento" checked />
+            Kit Para 02 Portas (R$ 5.250) Ndteck .
+          </label>
+        </div>
+
+        <div class="field">
+          <label class="checkbox">
+            <input type="checkbox" id="acesso" />
+            Controle de Acesso / Fechadura Eletrônica (R$ 980) Por Ponto.
+          </label>
+        </div>
+      </div>
+
+      <div class="resultado">
+        <span>Estimativa Inicial</span>
+        <strong id="total-estimado">R$ 3.030</strong>
+        <small>Valor aproximado. Sujeito a visita técnica no local.</small>
+        <a href="#contato" id="btn-enviar-simulador" class="btn-primary full">Solicitar Visita Técnica</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <div class="container contato-box">
+      <h2>Solicite um Orçamento </h2>
+      <form id="form-contato" class="form">
+        <input type="text" id="nome" placeholder="sua empresa" required />
+        <input type="tel" id="telefone" placeholder="(11) 99999-9999" required />
+        <textarea id="mensagem" rows="4" placeholder="Descreva o Tipo De Serviço..."></textarea>
+        <button type="submit" class="btn-primary">Enviar Solicitação</button>
+        <p id="status-envio" class="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Wo Securyt  .</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
